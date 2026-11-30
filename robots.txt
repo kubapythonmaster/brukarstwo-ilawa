@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kubapythonmaster.github.io/brukarstwo-ilawa/sitemap.xml
